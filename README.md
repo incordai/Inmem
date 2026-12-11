@@ -52,13 +52,13 @@ scan = incord.inmem.commit_scan(".")
 - **Hybrid vector + keyword + Metal/CUDA reranking** — 276 ms p50 fast hybrid (100% R@3) on Apple Metal GPU, 6.77 ms p50 ingest.
 - **Symbol-pinned 10-session compaction** — -70.1% tokens vs. uncompacted history with 100% fact retention (0% loss).
 - **Zero-MCP REST tool dispatch** — 41-token on-demand index vs. 2,743 tokens/turn eager MCP (-97.7%).
-- **Deterministic Guards + Independent Auditor** — 22.5 µs p95 secret/private-boundary guards (0% FPR) + independent LLM diff auditing.
+- **Deterministic Guards + 3-Stage Pre-Audit Pipeline** — 22.5 µs p95 secret/private-boundary guards (0% FPR), configurable guard escalation limits, headless `owner-approval off` mode, activity-heartbeat stall detection, and cheap-checks → Insi → independent LLM auditing.
 
 ## Links
-- **Official SDK (TypeScript & Python):** https://github.com/incordai/incord-sdk
+- **Official SDK v0.2.2 (TypeScript & Python):** https://github.com/incordai/incord-sdk
 - **npm:** https://www.npmjs.com/package/@incordai/sdk
 - **PyPI:** https://pypi.org/project/incord-sdk/
 - **Documentation:** https://incord.ai/docs
 - **Benchmarks:** https://incord.ai/benchmarks · https://github.com/incordai/watchman-benchmarks
-- **Watchman Desktop (bundles Inmem + Insi + Inveda + Incode):** https://incord.ai/download
+- **Watchman v1.0.8 (Desktop + Linux Headless CLI bundling Inmem + Insi + Inveda + Incode + Inbrowse + Inagent):** https://incord.ai/download
 - **Security & Vulnerability Reports:** security@incord.ai
